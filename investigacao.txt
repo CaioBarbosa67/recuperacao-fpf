@@ -1,0 +1,24 @@
+c6ad8f1 (Caio Barbosa 2026-12-02 11:42:27 -0400 1) Prazo de entrega: 3 dias úteis para Manaus e 7 dias úteis para as demais cidades
+
+O commit c6ad8f1, de Caio Barbosa, registrou a linha atual do prazo de entrega.
+
+Comparacao entre v1.0.0 e v1.1.0:
+ src/__init__.py     |  0
+ src/frete.py        |  8 ++++++++
+ testes.txt          |  8 ++++++++
+ tests/__init__.py   |  0
+ tests/test_frete.py | 19 +++++++++++++++++++
+ 5 files changed, 35 insertions(+)
+
+tag v1.0.0
+Tagger: Caio Barbosa <caio.262639@fpftech.edu.br>
+Date:   Wed Dec 2 11:43:12 2026 -0400
+
+Primeira versão estável
+
+commit c6ad8f1b38618fe134b5faa96fcf7ff28113536a
+Merge: ca85b08 893424b
+Author: Caio Barbosa <caio.262639@fpftech.edu.br>
+Date:   Wed Dec 2 11:42:27 2026 -0400
+
+    merge: une feature de entrega na main

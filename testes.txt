@@ -3,6 +3,6 @@ test_frete_ate_um_kg (test_frete.TestCalcularFrete.test_frete_ate_um_kg) ... ok
 test_peso_invalido (test_frete.TestCalcularFrete.test_peso_invalido) ... ok
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.000s
+Ran 3 tests in 0.001s
 
 OK

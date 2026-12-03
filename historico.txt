@@ -1,0 +1,19 @@
+*   cf00548 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from CaioBarbosa67/docs/como-rodar
+|\  
+| * b6dfc7b (origin/docs/como-rodar, docs/como-rodar) docs: adiciona instrucoes para executar testes
+|/  
+* db57c45 Add team member name to README
+* 73503ec (tag: v1.1.0) test: registra resultado dos testes
+* 257fb4a feat: implementa calculo de frete
+* 1ebbd41 test: adiciona testes para calculo de frete
+*   c6ad8f1 (tag: v1.0.0) merge: une feature de entrega na main
+|\  
+| * 893424b feat: adiciona regioes atendidas pela loja
+| * 6403714 feat: ajusta prazo de entrega para Manaus
+* | ca85b08 feat: atualiza prazo de entrega geral
+|/  
+* 69298d9 Revert "feat: adiciona promoção"
+* 4208751 feat: adiciona promoção
+* bbbeef6 docs: adiciona descricao da loja
+* d2673eb feat: adiciona prazo de entrega
+* 3db2fa0 chore: cria estrutura inicial da loja
